@@ -44,7 +44,6 @@ xcodebuild -project Squawk/Squawk.xcodeproj -scheme Squawk -destination 'platfor
 - **Zero third-party deps beyond FluidAudio** — everything else uses Apple frameworks
 - **Non-sandboxed** with Hardened Runtime (for CGEvent + Accessibility API)
 - **`@Observable` (not `ObservableObject`)** — macOS 14+ modern Swift patterns
-- **`function` statements** — never use `const f = () => {}` at module scope
 
 ## Phase Docs
 
